@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Forty Five Collective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-main">FORTY FIVE</span>
+                <span class="logo-sub">COLLECTIVE</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">HOME</a>
+                <a href="./services.html" class="nav-link">SERVICES</a>
+                <a href="./artists.html" class="nav-link">ARTISTS</a>
+                <a href="./contact.html" class="nav-link active">CONTACT</a>
+                <a href="../portals/login.html" class="nav-link login-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    LOGIN
+                </a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header contact-header">
+        <div class="container">
+            <h1>Get in <span class="highlight">Touch</span></h1>
+            <p>Ready to elevate your event? Contact us to discuss your entertainment needs.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="form-tabs">
+                        <button class="form-tab active" data-form="client">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            Direct Client
+                        </button>
+                        <button class="form-tab" data-form="coordinator">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                            Event Coordinator
+                        </button>
+                    </div>
+
+                    <!-- Direct Client Form -->
+                    <form id="clientForm" class="contact-form active">
+                        <h3>Send an Inquiry</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="clientName">Full Name *</label>
+                                <input type="text" id="clientName" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientEmail">Email *</label>
+                                <input type="email" id="clientEmail" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="clientPhone">Phone</label>
+                                <input type="tel" id="clientPhone" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventType">Event Type</label>
+                                <select id="eventType" name="eventType">
+                                    <option value="">Select event type</option>
+                                    <option value="wedding">Wedding</option>
+                                    <option value="corporate">Corporate</option>
+                                    <option value="private">Private Party</option>
+                                    <option value="nightclub">Nightclub/Venue</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientMessage">Message *</label>
+                            <textarea id="clientMessage" name="message" rows="5" placeholder="Tell us about your event..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn gold">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Send Inquiry
+                        </button>
+                    </form>
+
+                    <!-- Event Coordinator Form -->
+                    <form id="coordinatorForm" class="contact-form" style="display: none;">
+                        <h3>Event Coordinator Inquiry</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="coordName">Full Name *</label>
+                                <input type="text" id="coordName" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="coordEmail">Email *</label>
+                                <input type="email" id="coordEmail" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="businessName">Business Name *</label>
+                                <input type="text" id="businessName" name="businessName" placeholder="Your company" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Location *</label>
+                                <input type="text" id="location" name="location" placeholder="City, State" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="coordPhone">Phone</label>
+                                <input type="tel" id="coordPhone" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventDate">Date of Upcoming Event</label>
+                                <input type="date" id="eventDate" name="eventDate">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="coordMessage">Message *</label>
+                            <textarea id="coordMessage" name="message" rows="5" placeholder="Tell us about your upcoming event and how we can help..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn gold">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Send Inquiry
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Email</span>
+                            <a href="mailto:hello@45collective.com">hello@45collective.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Phone</span>
+                            <a href="tel:817-123-4567">817-123-4567</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">Location</span>
+                            <p>Dallas, Texas</p>
+                        </div>
+                    </div>
+
+                    <div class="response-guarantee">
+                        <h4>Fast Response Guaranteed</h4>
+                        <p>We typically respond to all inquiries within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-main">FORTY FIVE</span>
+                        <span class="logo-sub">COLLECTIVE</span>
+                    </a>
+                    <p class="footer-description">
+                        Full-service entertainment agency providing world-class DJs, live performers, and complete entertainment solutions for corporate events. We source it all—any size, any event.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>CONTACT</h4>
+                    <div class="contact-info">
+                        <a href="mailto:hello@45collective.com">hello@45collective.com</a>
+                        <a href="tel:817-123-4567">817-123-4567</a>
+                        <p><span class="highlight">Dallas-based. Nationwide.</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Forty Five Collective. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="./privacy.html">Privacy Policy</a>
+                    <a href="./terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Form tab switching
+        document.querySelectorAll('.form-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.form-tab').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                const formId = this.dataset.form;
+                document.querySelectorAll('.contact-form').forEach(form => {
+                    form.style.display = 'none';
+                });
+                document.getElementById(formId + 'Form').style.display = 'block';
+            });
+        });
+
+        // Form submissions
+        document.getElementById('clientForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showNotification('Thank you! Your inquiry has been submitted. We\'ll contact you within 24 hours.', 'success');
+            this.reset();
+        });
+
+        document.getElementById('coordinatorForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showNotification('Thank you! Your inquiry has been submitted. We\'ll contact you within 24 hours.', 'success');
+            this.reset();
+        });
+
+        // Check URL params for pre-selected form type
+        const urlParams = new URLSearchParams(window.location.search);
+        const type = urlParams.get('type');
+        if (type === 'coordinator') {
+            document.querySelector('[data-form="coordinator"]').click();
+        }
+    </script>
+</body>
+</html>

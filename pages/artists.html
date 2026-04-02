@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Artists | Forty Five Collective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-main">FORTY FIVE</span>
+                <span class="logo-sub">COLLECTIVE</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">HOME</a>
+                <a href="./services.html" class="nav-link">SERVICES</a>
+                <a href="./artists.html" class="nav-link active">ARTISTS</a>
+                <a href="./contact.html" class="nav-link">CONTACT</a>
+                <a href="../portals/login.html" class="nav-link login-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    LOGIN
+                </a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Artists</h1>
+            <p>Elite talent curated for exceptional events</p>
+        </div>
+    </section>
+
+    <!-- Artist Categories -->
+    <section class="artist-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">All Artists</button>
+                <button class="category-tab" data-category="dj">DJs</button>
+                <button class="category-tab" data-category="musician">Musicians</button>
+                <button class="category-tab" data-category="performer">Performers</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artists Grid -->
+    <section class="artists-grid-section">
+        <div class="container">
+            <div class="artists-grid">
+                <!-- Artist Card 1 -->
+                <div class="artist-card" data-category="dj">
+                    <div class="artist-image">
+                        <img src="../images/artist-1.jpg" alt="DJ Artist">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">DJ</span>
+                        <h3>Alexander Cruz</h3>
+                        <p>House & EDM specialist with 10+ years experience</p>
+                        <div class="artist-tags">
+                            <span>Corporate</span>
+                            <span>Nightlife</span>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Card 2 -->
+                <div class="artist-card" data-category="musician">
+                    <div class="artist-image">
+                        <img src="../images/artist-2.jpg" alt="Musician">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">Musician</span>
+                        <h3>Sarah Mitchell</h3>
+                        <p>Jazz vocalist with classical training</p>
+                        <div class="artist-tags">
+                            <span>Cocktail Hour</span>
+                            <span>Dinner</span>
+                            <span>Ceremony</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Card 3 -->
+                <div class="artist-card" data-category="dj">
+                    <div class="artist-image">
+                        <img src="../images/artist-3.jpg" alt="DJ Artist">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">DJ</span>
+                        <h3>Marcus Williams</h3>
+                        <p>Open format DJ, hip-hop & R&B specialist</p>
+                        <div class="artist-tags">
+                            <span>Clubs</span>
+                            <span>Private</span>
+                            <span>Corporate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Card 4 -->
+                <div class="artist-card" data-category="performer">
+                    <div class="artist-image">
+                        <img src="../images/artist-4.jpg" alt="Performer">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">Performer</span>
+                        <h3>The Velvet Trio</h3>
+                        <p>Acoustic jazz ensemble for elegant events</p>
+                        <div class="artist-tags">
+                            <span>Weddings</span>
+                            <span>Galas</span>
+                            <span>VIP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Card 5 -->
+                <div class="artist-card" data-category="dj">
+                    <div class="artist-image">
+                        <img src="../images/artist-5.jpg" alt="DJ Artist">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">DJ</span>
+                        <h3>Nina Rodriguez</h3>
+                        <p>Latin & international music specialist</p>
+                        <div class="artist-tags">
+                            <span>Festivals</span>
+                            <span>Cultural</span>
+                            <span>Corporate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist Card 6 -->
+                <div class="artist-card" data-category="musician">
+                    <div class="artist-image">
+                        <img src="../images/artist-6.jpg" alt="Musician">
+                    </div>
+                    <div class="artist-info">
+                        <span class="artist-category">Musician</span>
+                        <h3>James Chen</h3>
+                        <p>Solo pianist & keyboardist</p>
+                        <div class="artist-tags">
+                            <span>Ceremony</span>
+                            <span>Cocktail</span>
+                            <span>Dinner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist Application Section -->
+    <section id="apply" class="artist-application">
+        <div class="container">
+            <div class="application-wrapper">
+                <div class="application-info">
+                    <h2>Join Our Roster</h2>
+                    <p>Are you a talented DJ, musician, or performer? We're always looking for exceptional talent to join our curated network.</p>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9a55c" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Access to premium events</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9a55c" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Competitive compensation</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9a55c" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Professional representation</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9a55c" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Growth & development support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="application-form-wrapper">
+                    <form id="artistApplicationForm" class="application-form">
+                        <h3>Artist Application</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="legalName">Full Legal Name *</label>
+                                <input type="text" id="legalName" name="legalName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="stageName">Artist/Stage Name</label>
+                                <input type="text" id="stageName" name="stageName">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Primary Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select category</option>
+                                <option value="dj">DJ</option>
+                                <option value="musician">Musician</option>
+                                <option value="band">Band</option>
+                                <option value="performer">Performer</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="instagram">Instagram Handle</label>
+                            <input type="text" id="instagram" name="instagram" placeholder="@username">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="videoLink">Video/Performance Link</label>
+                            <input type="url" id="videoLink" name="videoLink" placeholder="YouTube, Vimeo, etc.">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bio">Bio/Background *</label>
+                            <textarea id="bio" name="bio" rows="4" placeholder="Tell us about your experience, style, and what makes you unique..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Location *</label>
+                            <input type="text" id="location" name="location" placeholder="City, State" required>
+                        </div>
+
+                        <div class="form-group file-upload">
+                            <label for="photos">Upload Photos/Press Kit</label>
+                            <input type="file" id="photos" name="photos" accept="image/*,.pdf" multiple>
+                            <span class="file-hint">JPG, PNG, or PDF. Max 10MB.</span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit Application
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-main">FORTY FIVE</span>
+                        <span class="logo-sub">COLLECTIVE</span>
+                    </a>
+                    <p class="footer-description">
+                        Full-service entertainment agency providing world-class DJs, live performers, and complete entertainment solutions for corporate events. We source it all—any size, any event.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>CONTACT</h4>
+                    <div class="contact-info">
+                        <a href="mailto:hello@45collective.com">hello@45collective.com</a>
+                        <a href="tel:817-123-4567">817-123-4567</a>
+                        <p><span class="highlight">Dallas-based. Nationwide.</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Forty Five Collective. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="./privacy.html">Privacy Policy</a>
+                    <a href="./terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Artist category filtering
+        document.querySelectorAll('.category-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                const category = this.dataset.category;
+                document.querySelectorAll('.artist-card').forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Form submission
+        document.getElementById('artistApplicationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showNotification('Application submitted successfully! We\'ll be in touch soon.', 'success');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

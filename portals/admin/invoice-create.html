@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Invoice | Forty Five Collective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/portal.css">
+    <link rel="stylesheet" href="../../css/invoices.css">
+    <link rel="icon" type="image/png" href="../../images/favicon.png">
+</head>
+<body>
+    <div class="portal-layout">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <a href="../../index.html" class="sidebar-logo">
+                    <span class="logo-main">FORTY FIVE</span>
+                    <span class="logo-sub">COLLECTIVE</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <span class="nav-section-title">Main</span>
+                    <a href="./index.html" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+                            <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                        </svg>
+                        Dashboard
+                    </a>
+                    <a href="#inquiries" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        Inquiries
+                    </a>
+                    <a href="#applications" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        Artist Applications
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <span class="nav-section-title">Finance</span>
+                    <a href="./invoices.html" class="nav-item active">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                        Invoices
+                    </a>
+                </div>
+                <div class="nav-section">
+                    <span class="nav-section-title">Management</span>
+                    <a href="#artists" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                        Artists
+                    </a>
+                    <a href="#clients" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                        Clients
+                    </a>
+                    <a href="#events" class="nav-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                        Events
+                    </a>
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar">A</div>
+                    <div class="user-details">
+                        <div class="user-name" id="userName">Admin</div>
+                        <div class="user-role">Administrator</div>
+                    </div>
+                </div>
+                <button class="logout-btn" id="logoutBtn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                        <polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>
+                    </svg>
+                    Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-back">
+                    <a href="./invoices.html" class="back-link">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                        Back to Invoices
+                    </a>
+                </div>
+                <h1>Create Invoice</h1>
+                <div class="auto-save-status">
+                    <span class="save-indicator" id="saveStatus">All changes saved</span>
+                </div>
+            </header>
+
+            <form class="invoice-form" id="invoiceForm">
+                <!-- Section 1: Details -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Invoice Details</h3>
+                    </div>
+                    <div class="section-body">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer">Customer *</label>
+                                <div class="customer-select-wrapper">
+                                    <select id="customer" name="customer" required>
+                                        <option value="">Select customer</option>
+                                    </select>
+                                    <button type="button" class="btn-link" id="createCustomerBtn">+ Create new customer</button>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="invoiceTitle">Invoice Title *</label>
+                                <input type="text" id="invoiceTitle" name="invoiceTitle" required placeholder="e.g., 2026 Fort Worth Art Fair">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="serviceDate">Service Date</label>
+                                <input type="date" id="serviceDate" name="serviceDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="invoiceId">Invoice ID</label>
+                                <input type="text" id="invoiceId" name="invoiceId" readonly class="readonly">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message to Customer</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Add a personal message..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2: Customer Details (shown when customer selected) -->
+                <div class="form-section" id="customerDetailsSection" style="display: none;">
+                    <div class="section-header">
+                        <h3>Customer Information</h3>
+                    </div>
+                    <div class="section-body" id="customerDetailsContent">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Section 3: Line Items -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Line Items</h3>
+                        <button type="button" class="btn-sm btn-secondary" id="addItemBtn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                            </svg>
+                            Add Item
+                        </button>
+                    </div>
+                    <div class="section-body">
+                        <div class="line-items-container" id="lineItemsContainer">
+                            <!-- Line items populated by JS -->
+                        </div>
+                        <div class="line-item-actions">
+                            <button type="button" class="btn-link" id="addDiscountBtn">+ Add discount</button>
+                        </div>
+                        <div class="invoice-totals">
+                            <div class="total-row">
+                                <span>Subtotal</span>
+                                <span id="subtotal">$0.00</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Tax</span>
+                                <span id="tax">$0.00</span>
+                            </div>
+                            <div class="total-row" id="discountRow" style="display: none;">
+                                <span>Discount</span>
+                                <span id="discount">-$0.00</span>
+                            </div>
+                            <div class="total-row" id="shippingRow" style="display: none;">
+                                <span>Shipping/Service</span>
+                                <span id="shipping">$0.00</span>
+                            </div>
+                            <button type="button" class="btn-link" id="addShippingBtn">+ Add shipping/service charge</button>
+                            <div class="total-row grand-total">
+                                <span>Total</span>
+                                <span id="total">$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 4: Schedule -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Schedule</h3>
+                    </div>
+                    <div class="section-body">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sendDate">Send</label>
+                                <select id="sendDate" name="sendDate">
+                                    <option value="immediately">Immediately</option>
+                                    <option value="7days">In 7 days</option>
+                                    <option value="14days">In 14 days</option>
+                                    <option value="30days">In 30 days</option>
+                                    <option value="endofmonth">End of month</option>
+                                    <option value="custom">Custom date</option>
+                                </select>
+                                <input type="date" id="customSendDate" name="customSendDate" class="hidden">
+                            </div>
+                            <div class="form-group">
+                                <label for="dueDate">Due Date</label>
+                                <select id="dueDate" name="dueDate">
+                                    <option value="receipt">Upon receipt</option>
+                                    <option value="7days">In 7 days</option>
+                                    <option value="14days">In 14 days</option>
+                                    <option value="30days" selected>In 30 days</option>
+                                    <option value="custom">Custom date</option>
+                                </select>
+                                <input type="date" id="customDueDate" name="customDueDate" class="hidden">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="depositDue">Deposit Due</label>
+                            <select id="depositDue" name="depositDue">
+                                <option value="none">No deposit required</option>
+                                <option value="50">50% due</option>
+                                <option value="custom">Custom amount</option>
+                                <option value="customdate">Custom date</option>
+                            </select>
+                            <div id="depositOptions" class="deposit-options hidden">
+                                <input type="number" id="depositAmount" name="depositAmount" placeholder="Deposit amount" min="0" step="0.01">
+                                <input type="date" id="depositDate" name="depositDate" placeholder="Deposit due date">
+                            </div>
+                            <span class="checkmark" id="depositCheckmark">✓ No deposit required</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 5: Share Via -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Share Via</h3>
+                    </div>
+                    <div class="section-body">
+                        <div class="share-options">
+                            <label class="share-option active">
+                                <input type="radio" name="shareMethod" value="email" checked>
+                                <span class="share-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </span>
+                                <span class="share-label">Email</span>
+                            </label>
+                            <label class="share-option">
+                                <input type="radio" name="shareMethod" value="text">
+                                <span class="share-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                    </svg>
+                                </span>
+                                <span class="share-label">Text Message</span>
+                            </label>
+                            <label class="share-option">
+                                <input type="radio" name="shareMethod" value="link">
+                                <span class="share-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                                    </svg>
+                                </span>
+                                <span class="share-label">Share Link</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 6: Reminders -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Reminders</h3>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="remindersToggle" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label">Send customers reminders</span>
+                        </label>
+                    </div>
+                    <div class="section-body" id="remindersSection">
+                        <div class="reminders-list" id="remindersList">
+                            <div class="reminder-item" data-reminder="1">
+                                <span class="reminder-text">Reminder 1: 7 days before due</span>
+                                <button type="button" class="reminder-delete" data-reminder="1">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="reminder-item" data-reminder="2">
+                                <span class="reminder-text">Reminder 2: On due date</span>
+                                <button type="button" class="reminder-delete" data-reminder="2">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="reminder-item" data-reminder="3">
+                                <span class="reminder-text">Reminder 3: 1 day after due</span>
+                                <button type="button" class="reminder-delete" data-reminder="3">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="reminder-item" data-reminder="4">
+                                <span class="reminder-text">Reminder 4: 3 days after due</span>
+                                <button type="button" class="reminder-delete" data-reminder="4">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-link" id="editRemindersBtn">Edit reminders</button>
+                    </div>
+                </div>
+
+                <!-- Section 7: Branding -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Branding</h3>
+                    </div>
+                    <div class="section-body">
+                        <div class="logo-upload">
+                            <label>Attach logo to invoice</label>
+                            <div class="upload-options">
+                                <button type="button" class="btn-sm btn-secondary" id="uploadLogoBtn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    Upload logo
+                                </button>
+                                <button type="button" class="btn-sm btn-secondary" id="selectFromLibraryBtn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                        <circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                                    </svg>
+                                    Select from library
+                                </button>
+                            </div>
+                            <div class="logo-preview" id="logoPreview" style="display: none;">
+                                <img src="" alt="Logo preview" id="logoPreviewImg">
+                                <button type="button" class="logo-remove" id="removeLogoBtn">&times;</button>
+                            </div>
+                            <input type="file" id="logoUpload" accept="image/*" hidden>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Actions -->
+                <div class="form-actions">
+                    <button type="button" class="btn-lg btn-secondary" id="previewBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                        </svg>
+                        Preview
+                    </button>
+                    <button type="button" class="btn-lg btn-secondary" id="saveQuoteBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+                            <polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>
+                        </svg>
+                        Save as Quote
+                    </button>
+                    <button type="submit" class="btn-lg btn-primary" id="sendInvoiceBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                        Send
+                    </button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <!-- Create Customer Modal -->
+    <div class="modal" id="createCustomerModal">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h2>Create New Customer</h2>
+                <button class="modal-close" id="closeCustomerModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="customerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="custFirstName">First Name *</label>
+                            <input type="text" id="custFirstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custLastName">Last Name *</label>
+                            <input type="text" id="custLastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="custEmail">Email Address *</label>
+                        <input type="email" id="custEmail" name="email" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group phone-group">
+                            <label for="custPhone">Phone</label>
+                            <div class="phone-input">
+                                <select id="countryCode" class="country-code">
+                                    <option value="+1">+1</option>
+                                    <option value="+44">+44</option>
+                                    <option value="+61">+61</option>
+                                    <option value="+49">+49</option>
+                                    <option value="+33">+33</option>
+                                </select>
+                                <input type="tel" id="custPhone" name="phone" placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="custCompany">Company Name</label>
+                            <input type="text" id="custCompany" name="company" placeholder="Optional">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Billing Address</label>
+                        <div class="address-fields">
+                            <select id="custCountry" class="address-country">
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                                <option value="UK">United Kingdom</option>
+                                <option value="AU">Australia</option>
+                            </select>
+                            <input type="text" id="custStreet" placeholder="Street address">
+                            <input type="text" id="custApt" placeholder="Apt, suite, unit (optional)">
+                            <div class="address-row">
+                                <input type="text" id="custCity" placeholder="City">
+                                <input type="text" id="custState" placeholder="State">
+                                <input type="text" id="custZip" placeholder="ZIP">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="custNotes">Notes (internal)</label>
+                        <textarea id="custNotes" name="notes" rows="2" placeholder="Internal notes about this customer..."></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-sm btn-secondary" id="cancelCustomerBtn">Cancel</button>
+                <button type="button" class="btn-sm btn-primary" id="saveCustomerBtn">Create Customer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div class="modal" id="previewModal">
+        <div class="modal-content modal-xl">
+            <div class="modal-header">
+                <h2>Invoice Preview</h2>
+                <button class="modal-close" id="closePreviewModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="invoice-preview" id="invoicePreview">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/invoice-create.js"></script>
+</body>
+</html>

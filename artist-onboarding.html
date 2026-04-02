@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Application | Forty Five Collective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/onboarding.css">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="nav-logo-small"><span class="logo-main">FORTY FIVE</span><span class="logo-sub">COLLECTIVE</span></a>
+            <div class="nav-links">
+                <a href="./index.html" class="nav-link">HOME</a>
+                <a href="./index.html#services" class="nav-link">SERVICES</a>
+                <a href="./index.html#artists" class="nav-link">ARTISTS</a>
+                <a href="./index.html#contact" class="nav-link">CONTACT</a>
+                <a href="./portals/login.html" class="nav-link login-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>LOGIN</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="onboarding-section">
+        <div class="container">
+            <div class="onboarding-header">
+                <p class="onboarding-tagline">ARTIST RECRUITMENT</p>
+                <h1 class="onboarding-title">Submit Your Application</h1>
+                <p class="onboarding-subtitle">Tell us about yourself and your craft. Our team reviews every application carefully.</p>
+            </div>
+
+            <form class="onboarding-form" id="artistApplicationForm">
+                <div class="form-section">
+                    <h2 class="form-section-title">Personal Information</h2>
+                    <div class="form-grid">
+                        <div class="form-group"><label for="fullName">Full Name (Government Name) *</label><input type="text" id="fullName" name="fullName" required placeholder="Your legal full name"></div>
+                        <div class="form-group"><label for="stageName">Artist/Stage Name</label><input type="text" id="stageName" name="stageName" placeholder="How you're known professionally"></div>
+                        <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" required placeholder="your@email.com"></div>
+                        <div class="form-group"><label for="phone">Phone Number *</label><input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000"></div>
+                        <div class="form-group full-width"><label for="location">Location (City/State) *</label><input type="text" id="location" name="location" required placeholder="e.g., Dallas, TX"></div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h2 class="form-section-title">Your Role</h2>
+                    <div class="form-group"><label for="position">Position/Role *</label><select id="position" name="position" required><option value="">Select your role</option><option value="dj">DJ</option><option value="band">Band</option><option value="vocalist">Vocalist</option><option value="musician">Musician</option><option value="performer">Performer</option><option value="other">Other</option></select></div>
+                    <div class="form-group"><label for="bio">Bio/Description *</label><textarea id="bio" name="bio" rows="5" required placeholder="Tell us who you are, what you do, your experience, and what makes you unique..."></textarea><span class="form-hint">Minimum 100 characters recommended</span></div>
+                </div>
+
+                <div class="form-section">
+                    <h2 class="form-section-title">Performance Samples</h2>
+                    <p class="form-section-desc">Share links to your work. These will be reviewed by our team.</p>
+                    <div class="link-section"><label>YouTube/Video Links</label><div class="link-rows" id="videoLinks"><div class="link-row"><input type="text" class="link-input" placeholder="https://youtube.com/watch?v=..."></div></div><button type="button" class="add-link-btn" data-target="videoLinks"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>Add Another Video Link</button><span class="form-hint">Paste full URLs. Links will be displayed as text for security review.</span></div>
+                    <div class="link-section"><label>Social Media</label><div class="social-rows" id="socialLinks"><div class="social-row"><select class="social-platform"><option value="">Select Platform</option><option value="instagram">Instagram</option><option value="tiktok">TikTok</option><option value="facebook">Facebook</option><option value="twitter">Twitter/X</option><option value="linkedin">LinkedIn</option><option value="other">Other</option></select><input type="text" class="social-handle" placeholder="@username or profile URL"></div></div><button type="button" class="add-link-btn" data-target="socialLinks"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>Add Another Social Media</button></div>
+                    <div class="link-section"><label>Additional Links</label><p class="link-desc">Website, SoundCloud, Spotify, Apple Music, etc.</p><div class="link-rows" id="additionalLinks"><div class="link-row"><input type="text" class="link-input" placeholder="https://..."></div></div><button type="button" class="add-link-btn" data-target="additionalLinks"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>Add Another Link</button></div>
+                </div>
+
+                <div class="form-section">
+                    <h2 class="form-section-title">Upload Materials</h2>
+                    <p class="form-section-desc">Photos, press kit, resume. Accepted formats: JPG, PNG, PDF (max 10MB each)</p>
+                    <div class="upload-area" id="uploadArea"><div class="upload-icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg></div><p class="upload-text">Drag and drop files here, or click to browse</p><p class="upload-hint">JPG, PNG, PDF up to 10MB each</p><input type="file" id="fileUpload" multiple accept=".jpg,.jpeg,.png,.pdf" hidden></div>
+                    <div class="uploaded-files" id="uploadedFiles"></div>
+                </div>
+
+                <div class="form-submit">
+                    <p class="submit-note">By submitting this application, you confirm that all information provided is accurate. Our team will review your application and contact you within 5-7 business days.</p>
+                    <button type="submit" class="submit-application-btn">SUBMIT APPLICATION<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Forty Five Collective. All rights reserved.</p></div></div></footer>
+
+    <script src="./js/main.js"></script>
+    <script>
+        const uploadArea=document.getElementById('uploadArea');const fileUpload=document.getElementById('fileUpload');const uploadedFiles=document.getElementById('uploadedFiles');let files=[];uploadArea.addEventListener('click',()=>fileUpload.click());uploadArea.addEventListener('dragover',e=>{e.preventDefault();uploadArea.classList.add('dragover')});uploadArea.addEventListener('dragleave',()=>uploadArea.classList.remove('dragover'));uploadArea.addEventListener('drop',e=>{e.preventDefault();uploadArea.classList.remove('dragover');handleFiles(e.dataTransfer.files)});fileUpload.addEventListener('change',e=>handleFiles(e.target.files));function handleFiles(newFiles){Array.from(newFiles).forEach(file=>{if(file.size<=10*1024*1024)files.push(file)});displayFiles()}function displayFiles(){uploadedFiles.innerHTML=files.map((file,index)=>`<div class="file-item"><span class="file-name">${file.name}</span><span class="file-size">${(file.size/1024/1024).toFixed(2)} MB</span><button type="button" class="remove-file" data-index="${index}">&times;</button></div>`).join('');document.querySelectorAll('.remove-file').forEach(btn=>{btn.addEventListener('click',()=>{files.splice(btn.dataset.index,1);displayFiles()})})}document.querySelectorAll('.add-link-btn').forEach(btn=>{btn.addEventListener('click',()=>{const target=document.getElementById(btn.dataset.target);const firstRow=target.firstElementChild;const newRow=firstRow.cloneNode(true);newRow.querySelectorAll('input').forEach(input=>input.value='');target.appendChild(newRow)})});document.getElementById('artistApplicationForm').addEventListener('submit',function(e){e.preventDefault();const formData={fullName:document.getElementById('fullName').value,stageName:document.getElementById('stageName').value,email:document.getElementById('email').value,phone:document.getElementById('phone').value,location:document.getElementById('location').value,position:document.getElementById('position').value,bio:document.getElementById('bio').value,status:'pending',date:new Date().toISOString()};let applications=JSON.parse(localStorage.getItem('artistApplications')||'[]');applications.push(formData);localStorage.setItem('artistApplications',JSON.stringify(applications));alert('Thank you for your application! Our team will review it and contact you within 5-7 business days.');this.reset();files=[];displayFiles()});
+    </script>
+</body>
+</html>
